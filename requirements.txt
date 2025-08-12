@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+python-telegram-bot
+twilio
+langchain
+openai
+python-dotenv
+python-multipart
